@@ -81,7 +81,7 @@ group :test do
   gem "database_cleaner-active_record"
 
   # Additional test helpers
-  gem "shoulda-matchers", "~> 7.0"
+  gem "shoulda-matchers", "~> 8.0"
 end
 
 group :development do
