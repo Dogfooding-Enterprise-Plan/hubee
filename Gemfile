@@ -69,7 +69,7 @@ group :development, :test do
   gem "factory_bot_rails", "~> 6.4"
 
   # Fake data generation [https://github.com/faker-ruby/faker]
-  gem "faker", "~> 3.5"
+  gem "faker", "~> 3.8"
 end
 
 group :test do
